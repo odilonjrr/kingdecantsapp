@@ -1,5 +1,5 @@
 // ============================================================
-// King Decantes - Menu inferior compartilhado (nav.js)
+// King Decants e Perfumaria - Menu inferior compartilhado (nav.js)
 // Um único menu para todas as telas: os links ficam sempre
 // iguais e a aba da tela atual fica destacada.
 // Telas com <body data-sem-menu> (login, formulação) não recebem menu.

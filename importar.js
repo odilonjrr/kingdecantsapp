@@ -1,5 +1,5 @@
 // ============================================================
-// King Decantes - Importar insumos de planilha (importar.js)
+// King Decants e Perfumaria - Importar insumos de planilha (importar.js)
 // Lê .xlsx/.xls/.csv no próprio navegador, entende o formato do
 // inventário (uma aba por categoria, colunas Produto, Tamanho,
 // Unid. medida, Quantidade, Unid. estoque, Marca, Observações),
