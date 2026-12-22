@@ -1,5 +1,5 @@
 // ============================================================
-// King Decantes - Conexão Supabase Client (supabaseClient.js)
+// King Decants e Perfumaria - Conexão Supabase Client (supabaseClient.js)
 // ============================================================
 
 const SUPABASE_URL = "https://nsvasuapyspighyvrrdr.supabase.co";

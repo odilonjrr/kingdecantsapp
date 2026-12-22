@@ -1,5 +1,5 @@
 // ============================================================
-// King Decantes - Lógica de Conexão, Cálculos e Supabase (app.js)
+// King Decants e Perfumaria - Lógica de Conexão, Cálculos e Supabase (app.js)
 // ============================================================
 
 // 1. Identificação do Usuário Ativo (Odilon ou Ursula)
